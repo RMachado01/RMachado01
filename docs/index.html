@@ -38,11 +38,11 @@
     <main id="conteudo">
       <section class="hero shell" id="inicio" aria-labelledby="hero-title">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Analista de dados · Python · SQL · AWS</p>
-          <h1 id="hero-title">Dados que viram decisão.</h1>
+          <p class="eyebrow">Renan Machado</p>
+          <h1 id="hero-title">Analista de dados com Python, SQL e AWS.</h1>
           <p class="hero-text">
-            Transformo bases espalhadas em pipelines, indicadores e modelos preditivos,
-            com Python, SQL e nuvem, testes e documentação.
+            Monto pipelines, consultas de análise, indicadores e modelos preditivos. Os projetos
+            abaixo usam dados públicos reais e têm testes e documentação.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projetos">Ver projetos</a>
@@ -67,14 +67,14 @@
 
       <section class="proof shell" aria-label="Resumo técnico">
         <p>Python e SQL</p>
-        <p>Pipelines e modelos preditivos</p>
-        <p>AWS S3 e testes automatizados</p>
+        <p>Power BI</p>
+        <p>AWS S3</p>
       </section>
 
       <section class="projects shell section" id="projetos" aria-labelledby="projects-title">
         <div class="section-heading reveal">
-          <h2 id="projects-title">Projetos de dados, do dado bruto à conclusão</h2>
-          <p>Dados públicos reais, decisões técnicas explicadas e resultados que podem ser conferidos.</p>
+          <h2 id="projects-title">Projetos</h2>
+          <p>Cada repositório explica no README as decisões técnicas e os resultados.</p>
         </div>
 
         <article class="project project-featured reveal">
@@ -114,9 +114,9 @@
             <h3>Indicadores do Banco Central + AWS S3</h3>
           </div>
           <p>
-            Pipeline em Python que baixa Selic, IPCA e dólar da API do Banco Central, guarda as
-            camadas bruta (JSON) e tratada (Parquet) num bucket do Amazon S3 e gera um relatório de
-            juro real que se atualiza sozinho todo mês. Testes de ponta a ponta com S3 simulado.
+            Baixa Selic, IPCA e dólar da API do Banco Central, guarda o dado bruto (JSON) e o tratado
+            (Parquet) num bucket do Amazon S3 e gera um relatório de juro real que se atualiza todo mês.
+            Os testes rodam o pipeline inteiro contra um S3 simulado.
           </p>
           <div class="data-metrics">
             <div><strong>3</strong><span>séries do Banco Central</span></div>
@@ -124,6 +124,26 @@
             <div><strong>Mensal</strong><span>relatório atualizado no CI</span></div>
           </div>
           <a class="text-link" href="https://github.com/RMachado01/indicadores-bcb-aws">
+            Ver código e documentação
+          </a>
+        </article>
+
+        <article class="data-case reveal">
+          <div>
+            <p class="project-kicker">SQL</p>
+            <h3>Atrasos de voos em SQL</h3>
+          </div>
+          <p>
+            Dez consultas sobre 336 mil voos que saíram de Nova York em 2013: atraso por companhia,
+            melhor horário para voar, efeito da visibilidade e tendência mês a mês. Usa JOIN,
+            subconsulta, CTE e funções de janela, e cada consulta dá o mesmo resultado no DuckDB e no SQLite.
+          </p>
+          <div class="data-metrics">
+            <div><strong>10</strong><span>consultas com pergunta e resultado</span></div>
+            <div><strong>37,8%</strong><span>dos voos das 21h saem 15 min atrasados</span></div>
+            <div><strong>2</strong><span>bancos com o mesmo resultado</span></div>
+          </div>
+          <a class="text-link" href="https://github.com/RMachado01/analise-sql-voos">
             Ver código e documentação
           </a>
         </article>
@@ -190,7 +210,7 @@
 
       <section class="about shell section" id="sobre" aria-labelledby="about-title">
         <div class="about-copy reveal">
-          <h2 id="about-title">Do dado espalhado à decisão.</h2>
+          <h2 id="about-title">Sobre mim</h2>
           <p>
             Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com dados numa central de
             segurança do setor bancário: automações em Python integradas a SQL Server e APIs, modelos
@@ -221,8 +241,8 @@
 
       <section class="contact shell section reveal" id="contato" aria-labelledby="contact-title">
         <p class="eyebrow">Disponível para oportunidades</p>
-        <h2 id="contact-title">Vamos conversar sobre dados.</h2>
-        <p>Busco oportunidades em análise de dados, engenharia de dados e BI.</p>
+        <h2 id="contact-title">Contato</h2>
+        <p>Estou procurando vaga em análise de dados, engenharia de dados ou BI.</p>
         <div class="contact-actions">
           <a class="button button-primary" href="https://www.linkedin.com/in/renan-machado-rhm">LinkedIn</a>
           <a class="button button-secondary" href="https://github.com/RMachado01">GitHub</a>

@@ -1,20 +1,18 @@
 <!-- Cabeçalho animado (onda) gerado pelo capsule-render -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:238636,100:2ea043&height=190&section=header&text=Renan%20Machado&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20%C2%B7%20Dados%20%C2%B7%20Produto&descAlignY=56&descSize=18&animation=fadeIn" alt="Renan Machado — Full Stack, Dados, Produto" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:238636,100:2ea043&height=190&section=header&text=Renan%20Machado&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Analista%20de%20Dados%20%C2%B7%20Python%20%C2%B7%20SQL%20%C2%B7%20AWS&descAlignY=56&descSize=18&animation=fadeIn" alt="Renan Machado — Analista de Dados, Python, SQL, AWS" width="100%">
 </p>
 
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://rmachado01.github.io/RMachado01/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=2EA043&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+com+vis%C3%A3o+de+dados;Next.js+%2B+Supabase+com+RLS%2C+testes+e+CI;Pipelines+ETL+em+Python+com+dados+reais;Do+requisito+ao+deploy" alt="Desenvolvedor Full Stack com visão de dados">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=2EA043&center=true&vCenter=true&width=760&lines=Analista+de+dados+com+Python+e+SQL;Pipelines+de+dados+com+pandas+e+Amazon+S3;Automa%C3%A7%C3%A3o%2C+Power+BI+e+modelos+preditivos;Estudando+para+AWS+Cloud+Practitioner" alt="Analista de dados com Python e SQL">
   </a>
 </p>
 
 <p align="center">
   <a href="https://rmachado01.github.io/RMachado01/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-238636?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
-  <!-- TODO: trocar SEU-USUARIO pelo seu usuário do LinkedIn e tirar o comentário
-  <a href="https://www.linkedin.com/in/SEU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  -->
+  <a href="https://www.linkedin.com/in/renan-machado-rhm"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://komarev.com/ghpvc/?username=RMachado01&style=for-the-badge&color=238636&label=VISITAS" alt="Visitas ao perfil">
 </p>
 
@@ -22,61 +20,72 @@
 
 ### 👋 Sobre mim
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e construo aplicações web e soluções de dados do problema ao deploy. Meu foco é entregar coisa que funciona em produção: banco com regras de acesso bem feitas, testes automatizados, CI e documentação que deixa o projeto fácil de manter.
+Sou analista de dados, formado em **Análise e Desenvolvimento de Sistemas**. No dia a dia trabalho com dados de uma central de segurança do setor bancário: automações em **Python** integradas a bancos **SQL Server** e APIs, **modelos preditivos** e indicadores em **Power BI**.
 
-- 🔭 Hoje: produto full stack com **Next.js + Supabase** e pipelines de dados em **Python**
-- 🎯 Aberto a vagas de **desenvolvimento full stack, back-end e dados**
+- 🔭 Hoje: pipelines de dados em Python, SQL e nuvem
+- 📚 Estudando: **AWS Certified Cloud Practitioner (CLF-C02)**
+- 🎯 Aberto a vagas de **dados** (análise, engenharia de dados júnior e BI)
 
 ### 🚀 Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>💰 <a href="https://github.com/RMachado01/minha-gestao">Minha Gestão</a></h4>
-      PWA de finanças pessoais, familiares e para motoristas de app: contas compartilhadas, cartões, investimentos, custo real por km, modo offline e assistente com IA. Dados isolados por usuário com <b>Row Level Security</b>.<br><br>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,supabase,postgres,tailwind" height="32" alt="Next.js, React, TypeScript, Supabase, PostgreSQL, Tailwind"><br>
-      <sub>Vitest · Playwright · GitHub Actions · Vercel</sub><br><br>
-      <a href="https://minha-gestao-pearl.vercel.app"><b>▶ Ver aplicação</b></a>
+      <h4>☁️ <a href="https://github.com/RMachado01/indicadores-bcb-aws">Indicadores do Banco Central + AWS S3</a></h4>
+      Pipeline que baixa Selic, IPCA e dólar da API do Banco Central, organiza um data lake em camadas (<b>bruto</b> e <b>tratado</b> em Parquet) no <b>Amazon S3</b> e gera um relatório de juro real que se atualiza todo mês. Testado com S3 simulado (moto).<br><br>
+      <img src="https://skillicons.dev/icons?i=python,aws,githubactions" height="32" alt="Python, AWS, GitHub Actions"><br>
+      <sub>pandas · boto3 · Parquet · Athena · pytest</sub>
     </td>
-    <td width="50%" valign="top">
-      <h4>📚 <a href="https://github.com/RMachado01/athenas">Athenas</a></h4>
-      Rede social de estudos: tarefas em linguagem natural, Pomodoro, metas, grupos e <b>flashcards com repetição espaçada (FSRS)</b>. Mais de 80 arquivos de teste (unidade, banco, E2E e acessibilidade), ADRs e backup criptografado.<br><br>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,supabase,tailwind,githubactions" height="32" alt="Next.js, React, TypeScript, Supabase, Tailwind, GitHub Actions"><br>
-      <sub>Vitest · Playwright + axe · PGlite · pnpm</sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/RMachado01/despesas-federais-transparencia">Despesas Federais</a></h4>
       Pipeline ETL com dados reais da API do Portal da Transparência → DuckDB → dashboard Streamlit com insights que se recalculam sozinhos (CAGR, concentração, volatilidade). Testado com pytest e CI.<br><br>
       <img src="https://skillicons.dev/icons?i=python,githubactions" height="32" alt="Python, GitHub Actions"><br>
-      <sub>Pandas · DuckDB · Streamlit · pytest</sub>
+      <sub>pandas · DuckDB · Streamlit · pytest</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/RMachado01/IA_PREVISAO-DE-SCORE">Previsão de Score de Crédito</a></h4>
+      Classificação de score (Good, Standard, Poor) com 100 mil registros. Mostra como a divisão aleatória infla a acurácia (81%) e valida por cliente: Random Forest com <b>68,1%</b> contra 53,3% do baseline.<br><br>
+      <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"><br>
+      <sub>pandas · scikit-learn · Pipeline · GroupShuffleSplit</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🏥 ASLI Comercial <sub>(cliente)</sub></h4>
-      Site institucional de uma distribuidora de produtos médicos: SEO, JSON-LD, acessibilidade, animações leves com Motion e formulário de contato. Inclui auditoria de domínio/TLS em produção. Código privado do cliente.<br><br>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,vercel" height="32" alt="Next.js, React, TypeScript, Vercel"><br><br>
-      <a href="https://www.aslicomercial.com.br"><b>▶ Ver site</b></a>
+      <h4>📉 <a href="https://github.com/RMachado01/Analise-de-Cancelamentos">Análise de Cancelamentos</a></h4>
+      Análise de 880 mil clientes que identifica o que leva ao cancelamento e simula o impacto de agir nos fatores controláveis: a taxa cai de <b>56,7% para 18,4%</b>.<br><br>
+      <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"><br>
+      <sub>pandas · matplotlib · Jupyter</sub>
     </td>
   </tr>
 </table>
 
-### 🛠️ Tecnologias
+<sub>Outros projetos: <a href="https://github.com/RMachado01/gov-gastos-viagens">Gastos com Viagens do Governo</a> (ETL + dashboard) · <a href="https://github.com/RMachado01/streamlit_fifa_deploy">Explorador FIFA 23</a> (app Streamlit com testes)</sub>
+
+### 🛠️ Ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&perline=7" alt="Front-end"><br>
-  <img src="https://skillicons.dev/icons?i=python,postgres,supabase,nodejs,git,githubactions,vercel&perline=7" alt="Back-end, dados e entrega">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI">
+  <br>
+  <img src="https://img.shields.io/badge/Excel%20%C2%B7%20Power%20Query-217346?style=for-the-badge" alt="Excel e Power Query">
+  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
 </p>
 
 <p align="center">
-  <sub><b>Dados:</b> Pandas · DuckDB · Streamlit · Power BI &nbsp;|&nbsp; <b>Qualidade:</b> Vitest · Playwright · pytest · TypeScript estrito</sub>
+  <sub><b>Dados:</b> SQL · DAX · Power Query · DuckDB · Parquet &nbsp;|&nbsp; <b>Qualidade:</b> pytest · CI no GitHub Actions</sub>
 </p>
 
 ### 📈 Atividade
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RMachado01&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&locale=pt-br" height="165" alt="Estatísticas do GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RMachado01&layout=compact&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&locale=pt-br" height="165" alt="Linguagens mais usadas">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RMachado01&layout=compact&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&locale=pt-br&exclude_repo=athenas,minha-gestao" height="165" alt="Linguagens mais usadas">
 </p>
 
 <p align="center">

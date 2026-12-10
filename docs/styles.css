@@ -578,3 +578,9 @@ h3 {
 .data-case + .data-case {
   margin-top: 24px;
 }
+
+/* Gráficos de análise: mostrar a imagem inteira, sem cortar as bordas */
+.project-media-contain img {
+  object-fit: contain;
+  background: #ffffff;
+}

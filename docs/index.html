@@ -5,18 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Portfólio de Renan Henrique Machado, desenvolvedor full stack com experiência em aplicações web e soluções de dados."
+      content="Portfólio de Renan Henrique Machado, analista de dados com Python, SQL e AWS."
     >
     <meta name="theme-color" content="#0d1117">
-    <meta property="og:title" content="Renan Machado | Desenvolvedor de Software">
+    <meta property="og:title" content="Renan Machado | Analista de Dados">
     <meta
       property="og:description"
-      content="Aplicações web e soluções de dados, do problema ao deploy."
+      content="Pipelines, indicadores e modelos preditivos com Python, SQL e AWS."
     >
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rmachado01.github.io/RMachado01/">
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/122324617?v=4">
-    <title>Renan Machado | Desenvolvedor de Software</title>
+    <title>Renan Machado | Analista de Dados</title>
     <link rel="icon" href="./assets/avatar.png" type="image/png">
     <link rel="stylesheet" href="./styles.css">
     <script src="./script.js" defer></script>
@@ -38,10 +38,11 @@
     <main id="conteudo">
       <section class="hero shell" id="inicio" aria-labelledby="hero-title">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Desenvolvedor full stack e dados</p>
-          <h1 id="hero-title">Código que vira produto.</h1>
+          <p class="eyebrow">Analista de dados · Python · SQL · AWS</p>
+          <h1 id="hero-title">Dados que viram decisão.</h1>
           <p class="hero-text">
-            Construo aplicações web e soluções de dados, do requisito ao deploy, com testes e documentação.
+            Transformo bases espalhadas em pipelines, indicadores e modelos preditivos,
+            com Python, SQL e nuvem, testes e documentação.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projetos">Ver projetos</a>
@@ -51,170 +52,180 @@
 
         <a
           class="hero-visual reveal"
-          href="https://minha-gestao-pearl.vercel.app"
-          aria-label="Abrir aplicação Minha Gestão"
+          href="https://github.com/RMachado01/despesas-federais-transparencia"
+          aria-label="Abrir o projeto Despesas Federais"
         >
           <img
-            src="./assets/minha-gestao.png"
-            width="1440"
-            height="1000"
-            alt="Tela de acesso da aplicação Minha Gestão"
+            src="./assets/despesas.png"
+            width="1400"
+            height="1220"
+            alt="Dashboard do projeto Despesas Federais com gráficos de gasto por ministério"
             fetchpriority="high"
           >
         </a>
       </section>
 
       <section class="proof shell" aria-label="Resumo técnico">
-        <p>TypeScript e Python</p>
-        <p>Aplicações em produção</p>
-        <p>Testes e documentação</p>
+        <p>Python e SQL</p>
+        <p>Pipelines e modelos preditivos</p>
+        <p>AWS S3 e testes automatizados</p>
       </section>
 
       <section class="projects shell section" id="projetos" aria-labelledby="projects-title">
         <div class="section-heading reveal">
-          <h2 id="projects-title">Projetos que mostram a entrega completa</h2>
-          <p>Produtos funcionais, decisões técnicas explicadas e resultados que podem ser avaliados.</p>
+          <h2 id="projects-title">Projetos de dados, do dado bruto à conclusão</h2>
+          <p>Dados públicos reais, decisões técnicas explicadas e resultados que podem ser conferidos.</p>
         </div>
 
         <article class="project project-featured reveal">
           <div class="project-copy">
-            <p class="project-kicker">Produto full stack</p>
-            <h3>Minha Gestão</h3>
+            <p class="project-kicker">Engenharia de dados</p>
+            <h3>Despesas Federais</h3>
             <p>
-              PWA financeira para uso pessoal, familiar e profissional. Reúne contas compartilhadas,
-              planejamento, investimentos, modo offline, custos veiculares e um assistente com IA.
+              Pipeline ETL com dados reais da API do Portal da Transparência, carga idempotente em
+              DuckDB e dashboard Streamlit que recalcula os insights a cada nova carga: crescimento
+              composto de 10,7% ao ano entre 2019 e 2025 e 76,2% do gasto concentrado em 3 ministérios.
             </p>
             <ul class="tech-list">
-              <li>Next.js</li>
-              <li>TypeScript</li>
-              <li>Supabase</li>
-              <li>PostgreSQL</li>
-              <li>Playwright</li>
+              <li>Python</li>
+              <li>pandas</li>
+              <li>DuckDB</li>
+              <li>Streamlit</li>
+              <li>pytest</li>
             </ul>
             <div class="project-links">
-              <a href="https://minha-gestao-pearl.vercel.app">Aplicação</a>
-              <a href="https://github.com/RMachado01/minha-gestao">Código</a>
+              <a href="https://github.com/RMachado01/despesas-federais-transparencia">Código e documentação</a>
             </div>
           </div>
-          <a class="project-media" href="https://minha-gestao-pearl.vercel.app">
+          <a class="project-media" href="https://github.com/RMachado01/despesas-federais-transparencia">
             <img
-              src="./assets/minha-gestao.png"
-              width="1440"
-              height="1000"
+              src="./assets/despesas.png"
+              width="1400"
+              height="1220"
               loading="lazy"
-              alt="Interface de autenticação do Minha Gestão"
+              alt="Dashboard de despesas federais por ministério"
             >
+          </a>
+        </article>
+
+        <article class="data-case reveal">
+          <div>
+            <p class="project-kicker">Dados na nuvem</p>
+            <h3>Indicadores do Banco Central + AWS S3</h3>
+          </div>
+          <p>
+            Pipeline em Python que baixa Selic, IPCA e dólar da API do Banco Central, guarda as
+            camadas bruta (JSON) e tratada (Parquet) num bucket do Amazon S3 e gera um relatório de
+            juro real que se atualiza sozinho todo mês. Testes de ponta a ponta com S3 simulado.
+          </p>
+          <div class="data-metrics">
+            <div><strong>3</strong><span>séries do Banco Central</span></div>
+            <div><strong>S3</strong><span>camadas bruta e tratada</span></div>
+            <div><strong>Mensal</strong><span>relatório atualizado no CI</span></div>
+          </div>
+          <a class="text-link" href="https://github.com/RMachado01/indicadores-bcb-aws">
+            Ver código e documentação
           </a>
         </article>
 
         <article class="project project-reverse reveal">
           <div class="project-copy">
-            <p class="project-kicker">Experiência web</p>
-            <h3>ASLI Comercial</h3>
+            <p class="project-kicker">Machine learning</p>
+            <h3>Previsão de Score de Crédito</h3>
             <p>
-              Presença digital institucional para uma distribuidora de produtos médicos. A interface
-              prioriza confiança, acessibilidade, clareza da oferta e contato comercial.
-              Projeto de cliente, com código privado.
+              Classificação de score com 100 mil registros. A validação por cliente mostra que a
+              divisão aleatória inflava a acurácia para 81%; o Random Forest chega a 68,1% em clientes
+              nunca vistos, contra 53,3% do baseline.
             </p>
             <ul class="tech-list">
-              <li>Next.js</li>
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>Motion</li>
+              <li>Python</li>
+              <li>scikit-learn</li>
+              <li>pandas</li>
+              <li>Pipeline</li>
             </ul>
             <div class="project-links">
-              <a href="https://www.aslicomercial.com.br">Site no ar</a>
+              <a href="https://github.com/RMachado01/IA_PREVISAO-DE-SCORE">Código e documentação</a>
             </div>
           </div>
-          <a class="project-media" href="https://www.aslicomercial.com.br">
+          <a class="project-media project-media-contain" href="https://github.com/RMachado01/IA_PREVISAO-DE-SCORE">
             <img
-              src="./assets/asli.png"
-              width="1440"
-              height="1000"
+              src="./assets/score.png"
+              width="558"
+              height="454"
               loading="lazy"
-              alt="Página institucional da ASLI Comercial"
+              alt="Matriz de confusão do modelo de score de crédito"
             >
           </a>
         </article>
 
-        <article class="data-case reveal">
-          <div>
-            <p class="project-kicker">Produto full stack</p>
-            <h3>Athenas</h3>
+        <article class="project reveal">
+          <div class="project-copy">
+            <p class="project-kicker">Análise de dados</p>
+            <h3>Análise de Cancelamentos</h3>
+            <p>
+              Análise de mais de 880 mil clientes que identifica o que leva ao cancelamento e simula o
+              impacto de agir nos fatores que a empresa controla: a taxa cai de 56,7% para 18,4%.
+            </p>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>pandas</li>
+              <li>matplotlib</li>
+              <li>Jupyter</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/RMachado01/Analise-de-Cancelamentos">Código e documentação</a>
+            </div>
           </div>
-          <p>
-            Rede social de estudos com tarefas em linguagem natural, Pomodoro, metas, grupos e
-            flashcards com repetição espaçada (FSRS). Banco com RLS forçada, mais de 80 arquivos de
-            teste (unidade, banco, E2E e acessibilidade), decisões registradas em ADRs e CI.
-          </p>
-          <ul class="tech-list">
-            <li>Next.js</li>
-            <li>TypeScript</li>
-            <li>Supabase</li>
-            <li>Vitest</li>
-            <li>Playwright</li>
-          </ul>
-          <a class="text-link" href="https://github.com/RMachado01/athenas">
-            Ver código e documentação
-          </a>
-        </article>
-
-        <article class="data-case reveal">
-          <div>
-            <p class="project-kicker">Engenharia de dados</p>
-            <h3>Despesas Federais</h3>
-          </div>
-          <p>
-            Pipeline ETL com dados reais do Portal da Transparência, armazenamento em DuckDB,
-            testes automatizados e dashboard Streamlit. A análise cobre 2019 a 2025 e recalcula os
-            insights quando novos períodos são carregados.
-          </p>
-          <div class="data-metrics">
-            <div><strong>2019-2025</strong><span>período analisado</span></div>
-            <div><strong>10,7%</strong><span>crescimento anual composto</span></div>
-            <div><strong>76,2%</strong><span>concentração em 3 ministérios</span></div>
-          </div>
-          <a class="text-link" href="https://github.com/RMachado01/despesas-federais-transparencia">
-            Ver código e documentação
+          <a class="project-media project-media-contain" href="https://github.com/RMachado01/Analise-de-Cancelamentos">
+            <img
+              src="./assets/cancelamentos.png"
+              width="1490"
+              height="789"
+              loading="lazy"
+              alt="Gráficos da taxa de cancelamento por fator"
+            >
           </a>
         </article>
       </section>
 
       <section class="about shell section" id="sobre" aria-labelledby="about-title">
         <div class="about-copy reveal">
-          <h2 id="about-title">Código, contexto e responsabilidade pela entrega.</h2>
+          <h2 id="about-title">Do dado espalhado à decisão.</h2>
           <p>
-            Sou formado em Análise e Desenvolvimento de Sistemas. Gosto de entender o problema,
-            escolher uma arquitetura proporcional e deixar o projeto fácil de executar, testar e manter.
+            Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com dados numa central de
+            segurança do setor bancário: automações em Python integradas a SQL Server e APIs, modelos
+            preditivos e indicadores em Power BI. Estou me preparando para a certificação AWS Cloud
+            Practitioner (CLF-C02).
           </p>
         </div>
 
         <dl class="capabilities reveal">
           <div>
-            <dt>Front-end</dt>
-            <dd>TypeScript, React, Next.js, HTML e CSS</dd>
+            <dt>Dados</dt>
+            <dd>Python, pandas, SQL (SQL Server), DuckDB e Parquet</dd>
           </div>
           <div>
-            <dt>Back-end e dados</dt>
-            <dd>Python, APIs REST, PostgreSQL, Supabase, Pandas e DuckDB</dd>
+            <dt>BI e planilhas</dt>
+            <dd>Power BI (DAX e Power Query) e Excel com Power Query, fórmulas e consumo de API</dd>
           </div>
           <div>
-            <dt>Qualidade</dt>
-            <dd>Vitest, Playwright, pytest, validação de tipos e documentação técnica</dd>
+            <dt>IA e nuvem</dt>
+            <dd>scikit-learn (Random Forest, KNN) e AWS S3 com boto3</dd>
           </div>
           <div>
-            <dt>Entrega</dt>
-            <dd>GitHub, Vercel, Streamlit, integração contínua e revisão responsiva</dd>
+            <dt>Qualidade e entrega</dt>
+            <dd>Git, GitHub Actions, pytest e documentação técnica</dd>
           </div>
         </dl>
       </section>
 
       <section class="contact shell section reveal" id="contato" aria-labelledby="contact-title">
         <p class="eyebrow">Disponível para oportunidades</p>
-        <h2 id="contact-title">Vamos conversar sobre o próximo desafio.</h2>
-        <p>Busco oportunidades em desenvolvimento de software, full stack e dados.</p>
+        <h2 id="contact-title">Vamos conversar sobre dados.</h2>
+        <p>Busco oportunidades em análise de dados, engenharia de dados e BI.</p>
         <div class="contact-actions">
-          <a class="button button-primary" href="https://github.com/RMachado01">GitHub</a>
+          <a class="button button-primary" href="https://www.linkedin.com/in/renan-machado-rhm">LinkedIn</a>
+          <a class="button button-secondary" href="https://github.com/RMachado01">GitHub</a>
         </div>
       </section>
     </main>

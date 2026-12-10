@@ -33,12 +33,14 @@ Sou analista de dados, formado em **Análise e Desenvolvimento de Sistemas**. No
     <td width="50%" valign="top">
       <h4>☁️ <a href="https://github.com/RMachado01/indicadores-bcb-aws">Indicadores do Banco Central + AWS S3</a></h4>
       Pipeline que baixa Selic, IPCA e dólar da API do Banco Central, organiza um data lake em camadas (<b>bruto</b> e <b>tratado</b> em Parquet) no <b>Amazon S3</b> e gera um relatório de juro real que se atualiza todo mês. Testado com S3 simulado (moto).<br><br>
+      <a href="https://github.com/RMachado01/indicadores-bcb-aws"><img src="docs/assets/indicadores.png" width="100%" alt="Gráfico de Selic, IPCA, juro real e dólar gerado pelo pipeline"></a><br><br>
       <img src="https://skillicons.dev/icons?i=python,aws,githubactions" height="32" alt="Python, AWS, GitHub Actions"><br>
       <sub>pandas · boto3 · Parquet · Athena · pytest</sub>
     </td>
     <td width="50%" valign="top">
       <h4>📊 <a href="https://github.com/RMachado01/despesas-federais-transparencia">Despesas Federais</a></h4>
       Pipeline ETL com dados reais da API do Portal da Transparência → DuckDB → dashboard Streamlit com insights que se recalculam sozinhos (CAGR, concentração, volatilidade). Testado com pytest e CI.<br><br>
+      <a href="https://github.com/RMachado01/despesas-federais-transparencia"><img src="docs/assets/despesas.png" width="100%" alt="Dashboard de despesas federais por ministério"></a><br><br>
       <img src="https://skillicons.dev/icons?i=python,githubactions" height="32" alt="Python, GitHub Actions"><br>
       <sub>pandas · DuckDB · Streamlit · pytest</sub>
     </td>
@@ -47,12 +49,14 @@ Sou analista de dados, formado em **Análise e Desenvolvimento de Sistemas**. No
     <td width="50%" valign="top">
       <h4>🤖 <a href="https://github.com/RMachado01/IA_PREVISAO-DE-SCORE">Previsão de Score de Crédito</a></h4>
       Classificação de score (Good, Standard, Poor) com 100 mil registros. Mostra como a divisão aleatória infla a acurácia (81%) e valida por cliente: Random Forest com <b>68,1%</b> contra 53,3% do baseline.<br><br>
+      <a href="https://github.com/RMachado01/IA_PREVISAO-DE-SCORE"><img src="docs/assets/score.png" width="100%" alt="Matriz de confusão do modelo de score"></a><br><br>
       <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"><br>
       <sub>pandas · scikit-learn · Pipeline · GroupShuffleSplit</sub>
     </td>
     <td width="50%" valign="top">
       <h4>📉 <a href="https://github.com/RMachado01/Analise-de-Cancelamentos">Análise de Cancelamentos</a></h4>
       Análise de 880 mil clientes que identifica o que leva ao cancelamento e simula o impacto de agir nos fatores controláveis: a taxa cai de <b>56,7% para 18,4%</b>.<br><br>
+      <a href="https://github.com/RMachado01/Analise-de-Cancelamentos"><img src="docs/assets/cancelamentos.png" width="100%" alt="Taxa de cancelamento por fator"></a><br><br>
       <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"><br>
       <sub>pandas · matplotlib · Jupyter</sub>
     </td>

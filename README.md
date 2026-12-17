@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://rmachado01.github.io/RMachado01/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-238636?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/renan-machado-rhm"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://komarev.com/ghpvc/?username=RMachado01&style=for-the-badge&color=238636&label=VISITAS" alt="Visitas ao perfil">
 </p>
 
 ---
@@ -100,9 +99,6 @@ Estou estudando para a AWS Certified Cloud Practitioner (CLF-C02) e procurando v
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RMachado01&layout=compact&hide_border=true&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&locale=pt-br&exclude_repo=athenas,minha-gestao" height="165" alt="Linguagens mais usadas">
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RMachado01&hide_border=true&background=0d1117&ring=2ea043&fire=2ea043&currStreakLabel=2ea043&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&locale=pt_BR" alt="Sequência de contribuições">
-</p>
 
 <!-- Cobrinha comendo as contribuições: gerada pelo workflow .github/workflows/snake.yml -->
 <p align="center">

@@ -20,7 +20,7 @@
 
 ### Sobre mim
 
-Sou analista de dados, formado em Análise e Desenvolvimento de Sistemas. No trabalho cuido dos dados de uma central de segurança do setor bancário: automações em Python ligadas a bancos SQL Server e APIs, modelos preditivos e indicadores em Power BI.
+Sou analista de dados, formado em Análise e Desenvolvimento de Sistemas. No trabalho cuido dos dados de uma central de segurança do setor bancário: automações em Python ligadas a bancos SQL Server e APIs, modelos preditivos e indicadores em Power BI. Um processo que levava 8 horas hoje roda em uns 20 minutos, e são 10 indicadores usados pela coordenação e pela gerência.
 
 Estou estudando para a AWS Certified Cloud Practitioner (CLF-C02) e procurando vaga em dados: análise, engenharia de dados júnior ou BI.
 
@@ -29,18 +29,18 @@ Estou estudando para a AWS Certified Cloud Practitioner (CLF-C02) e procurando v
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/RMachado01/detector-fraude-cartao">Detector de fraude em cartão</a></h4>
+      Regras com pontuação para flagrar fraude em cartão, sem caixa-preta: cada alerta sai com o motivo escrito. Dados sintéticos gerados por código, 147 alertas com 88% de precisão e 57% das fraudes pegas. Baixar o limite pega mais fraude, mas os alertas à toa pulam de 17 para 280.<br><br>
+      <a href="https://github.com/RMachado01/detector-fraude-cartao"><img src="https://raw.githubusercontent.com/RMachado01/detector-fraude-cartao/main/outputs/resultado.png" width="100%" alt="Precisão, recall e distribuição de pontos do detector de fraude"></a><br><br>
+      <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"><br>
+      <sub>pandas · regras de negócio · pytest</sub>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/RMachado01/indicadores-bcb-aws">Indicadores do Banco Central no AWS S3</a></h4>
       Baixa Selic, IPCA e dólar da API do Banco Central, guarda o dado bruto e o tratado (em Parquet) num bucket do S3 e gera um relatório de juro real que se atualiza todo mês. Os testes usam um S3 simulado.<br><br>
       <a href="https://github.com/RMachado01/indicadores-bcb-aws"><img src="docs/assets/indicadores.png" width="100%" alt="Gráfico de Selic, IPCA, juro real e dólar gerado pelo pipeline"></a><br><br>
       <img src="https://skillicons.dev/icons?i=python,aws,githubactions" height="32" alt="Python, AWS, GitHub Actions"><br>
       <sub>pandas · boto3 · Parquet · Athena · pytest</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/RMachado01/despesas-federais-transparencia">Despesas Federais</a></h4>
-      ETL com dados reais da API do Portal da Transparência, carga em DuckDB e dashboard em Streamlit. Os indicadores (crescimento anual, concentração, volatilidade) são recalculados a cada carga.<br><br>
-      <a href="https://github.com/RMachado01/despesas-federais-transparencia"><img src="docs/assets/despesas.png" width="100%" alt="Dashboard de despesas federais por ministério"></a><br><br>
-      <img src="https://skillicons.dev/icons?i=python,githubactions" height="32" alt="Python, GitHub Actions"><br>
-      <sub>pandas · DuckDB · Streamlit · pytest</sub>
     </td>
   </tr>
   <tr>
@@ -68,7 +68,7 @@ Estou estudando para a AWS Certified Cloud Practitioner (CLF-C02) e procurando v
     <td width="50%" valign="top">
       <h4>Outros</h4>
       <a href="https://github.com/RMachado01/gov-gastos-viagens">Gastos com Viagens do Governo</a>: ETL e dashboard com os arquivos oficiais de viagens a serviço.<br><br>
-      <a href="https://github.com/RMachado01/streamlit_fifa_deploy">Explorador FIFA 23</a>: app em Streamlit com a limpeza dos dados testada.
+      <a href="https://github.com/RMachado01/despesas-federais-transparencia">Despesas Federais</a>: ETL da API do Portal da Transparência, DuckDB e dashboard em Streamlit.
     </td>
   </tr>
 </table>
